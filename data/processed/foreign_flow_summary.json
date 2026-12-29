@@ -1,78 +1,78 @@
 {
   "macro": {
     "date": "2026-12-29",
-    "ihsg_net_foreign_1d": -110313860457,
-    "ihsg_net_foreign_1d_formatted": "-Rp 110.3 M",
-    "ihsg_net_foreign_5d": -67912469448,
-    "ihsg_net_foreign_5d_formatted": "-Rp 67.9 M",
+    "ihsg_net_foreign_1d": -73418016455,
+    "ihsg_net_foreign_1d_formatted": "-Rp 73.4 M",
+    "ihsg_net_foreign_5d": -31016625446,
+    "ihsg_net_foreign_5d_formatted": "-Rp 31.0 M",
     "status": "Net Outflow",
     "sentiment": "Distribusi / Rotasi Keluar Asing",
-    "advances": 22,
-    "declines": 37,
-    "unchanged": 7,
-    "market_breadth": "22 : 37",
+    "advances": 18,
+    "declines": 32,
+    "unchanged": 16,
+    "market_breadth": "18 : 32",
     "top_foreign_buy": [
       {
         "ticker": "BBRI",
-        "net_1d": 37819863882,
-        "net_1d_formatted": "+Rp 37.8 M",
+        "net_1d": 16624521063,
+        "net_1d_formatted": "+Rp 16.6 M",
         "status": "Outflow Asing"
       },
       {
         "ticker": "TLKM",
-        "net_1d": 9602235202,
-        "net_1d_formatted": "+Rp 9.6 M",
+        "net_1d": 7168641189,
+        "net_1d_formatted": "+Rp 7.2 M",
         "status": "Netral / Rotasi Normal"
       },
       {
         "ticker": "BMRI",
-        "net_1d": 9155101511,
-        "net_1d_formatted": "+Rp 9.2 M",
+        "net_1d": 2022599278,
+        "net_1d_formatted": "+Rp 2.0 M",
         "status": "Inflow Asing"
       },
       {
         "ticker": "BREN",
-        "net_1d": 6117704344,
-        "net_1d_formatted": "+Rp 6.1 M",
+        "net_1d": 1497452022,
+        "net_1d_formatted": "+Rp 1.5 M",
         "status": "Inflow Asing"
       },
       {
         "ticker": "BBNI",
-        "net_1d": 5784807412,
-        "net_1d_formatted": "+Rp 5.8 M",
+        "net_1d": 1267443302,
+        "net_1d_formatted": "+Rp 1.3 M",
         "status": "Netral / Rotasi Normal"
       }
     ],
     "top_foreign_sell": [
       {
         "ticker": "AADI",
-        "net_1d": -54579597521,
-        "net_1d_formatted": "-Rp 54.6 M",
-        "status": "Distribusi Besar Asing"
+        "net_1d": -31559279702,
+        "net_1d_formatted": "-Rp 31.6 M",
+        "status": "Outflow Asing"
       },
       {
         "ticker": "ADRO",
-        "net_1d": -35145327517,
-        "net_1d_formatted": "-Rp 35.1 M",
+        "net_1d": -13037801618,
+        "net_1d_formatted": "-Rp 13.0 M",
         "status": "Outflow Asing"
       },
       {
         "ticker": "ASII",
-        "net_1d": -16145965061,
-        "net_1d_formatted": "-Rp 16.1 M",
+        "net_1d": -10878140096,
+        "net_1d_formatted": "-Rp 10.9 M",
         "status": "Netral / Rotasi Normal"
       },
       {
-        "ticker": "AMMN",
-        "net_1d": -12855921126,
-        "net_1d_formatted": "-Rp 12.9 M",
-        "status": "Outflow Asing"
+        "ticker": "PTBA",
+        "net_1d": -5901799577,
+        "net_1d_formatted": "-Rp 5.9 M",
+        "status": "Netral / Rotasi Normal"
       },
       {
-        "ticker": "MDKA",
-        "net_1d": -9750175000,
-        "net_1d_formatted": "-Rp 9.8 M",
-        "status": "Outflow Asing"
+        "ticker": "ADMR",
+        "net_1d": -5716318130,
+        "net_1d_formatted": "-Rp 5.7 M",
+        "status": "Netral / Rotasi Normal"
       }
     ],
     "data_source": "Order Flow Proxy Model (Fallback)",
@@ -83,16 +83,16 @@
     "AADI": {
       "ticker": "AADI",
       "foreign_participation_pct": 32.0,
-      "net_foreign_1d": -54579597521,
-      "net_foreign_1d_formatted": "-Rp 54.6 M",
-      "net_foreign_5d": -56794060657,
-      "net_foreign_5d_formatted": "-Rp 56.8 M",
-      "net_foreign_20d": -105394758917,
-      "net_foreign_20d_formatted": "-Rp 105.4 M",
-      "net_foreign_65d": -182513209020,
-      "net_foreign_65d_formatted": "-Rp 182.5 M",
-      "status": "Heavy Distribution",
-      "status_id": "Distribusi Besar Asing",
+      "net_foreign_1d": -31559279702,
+      "net_foreign_1d_formatted": "-Rp 31.6 M",
+      "net_foreign_5d": -33773742838,
+      "net_foreign_5d_formatted": "-Rp 33.8 M",
+      "net_foreign_20d": -82374441098,
+      "net_foreign_20d_formatted": "-Rp 82.4 M",
+      "net_foreign_65d": -159492891201,
+      "net_foreign_65d_formatted": "-Rp 159.5 M",
+      "status": "Moderate Outflow",
+      "status_id": "Outflow Asing",
       "badge_color": "rose",
       "dates": [
         "28 Sep",
@@ -293,7 +293,7 @@
         -1462434672,
         194390992,
         242269409,
-        -54579597521
+        -31559279702
       ],
       "daily_prices": [
         11625,
@@ -360,21 +360,21 @@
         9025,
         9050,
         9075,
-        8450
+        8725
       ],
       "last_date": "2026-12-29"
     },
     "ACES": {
       "ticker": "ACES",
       "foreign_participation_pct": 28.0,
-      "net_foreign_1d": 417260755,
-      "net_foreign_1d_formatted": "+Rp 417 Jt",
-      "net_foreign_5d": 149221944,
-      "net_foreign_5d_formatted": "+Rp 149 Jt",
-      "net_foreign_20d": 1584431329,
-      "net_foreign_20d_formatted": "+Rp 1.6 M",
-      "net_foreign_65d": 10153036135,
-      "net_foreign_65d_formatted": "+Rp 10.2 M",
+      "net_foreign_1d": 171712245,
+      "net_foreign_1d_formatted": "+Rp 172 Jt",
+      "net_foreign_5d": -96326566,
+      "net_foreign_5d_formatted": "-Rp 96 Jt",
+      "net_foreign_20d": 1338882819,
+      "net_foreign_20d_formatted": "+Rp 1.3 M",
+      "net_foreign_65d": 9907487625,
+      "net_foreign_65d_formatted": "+Rp 9.9 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -577,7 +577,7 @@
         -128877190,
         -140835813,
         -178038804,
-        417260755
+        171712245
       ],
       "daily_prices": [
         342,
@@ -644,21 +644,21 @@
         378,
         376,
         370,
-        378
+        373
       ],
       "last_date": "2026-12-29"
     },
     "ADMR": {
       "ticker": "ADMR",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -9326705906,
-      "net_foreign_1d_formatted": "-Rp 9.3 M",
-      "net_foreign_5d": -9412114748,
-      "net_foreign_5d_formatted": "-Rp 9.4 M",
-      "net_foreign_20d": -12693250364,
-      "net_foreign_20d_formatted": "-Rp 12.7 M",
-      "net_foreign_65d": -47964224200,
-      "net_foreign_65d_formatted": "-Rp 48.0 M",
+      "net_foreign_1d": -5716318130,
+      "net_foreign_1d_formatted": "-Rp 5.7 M",
+      "net_foreign_5d": -5801726972,
+      "net_foreign_5d_formatted": "-Rp 5.8 M",
+      "net_foreign_20d": -9082862588,
+      "net_foreign_20d_formatted": "-Rp 9.1 M",
+      "net_foreign_65d": -44353836424,
+      "net_foreign_65d_formatted": "-Rp 44.4 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -861,7 +861,7 @@
         265986664,
         -241543072,
         -109852434,
-        -9326705906
+        -5716318130
       ],
       "daily_prices": [
         1525,
@@ -928,21 +928,21 @@
         1040,
         1030,
         1025,
-        955
+        983
       ],
       "last_date": "2026-12-29"
     },
     "ADRO": {
       "ticker": "ADRO",
       "foreign_participation_pct": 38.0,
-      "net_foreign_1d": -35145327517,
-      "net_foreign_1d_formatted": "-Rp 35.1 M",
-      "net_foreign_5d": -33903952083,
-      "net_foreign_5d_formatted": "-Rp 33.9 M",
-      "net_foreign_20d": -8382704038,
-      "net_foreign_20d_formatted": "-Rp 8.4 M",
-      "net_foreign_65d": -51595768005,
-      "net_foreign_65d_formatted": "-Rp 51.6 M",
+      "net_foreign_1d": -13037801618,
+      "net_foreign_1d_formatted": "-Rp 13.0 M",
+      "net_foreign_5d": -11796426184,
+      "net_foreign_5d_formatted": "-Rp 11.8 M",
+      "net_foreign_20d": 13724821861,
+      "net_foreign_20d_formatted": "+Rp 13.7 M",
+      "net_foreign_65d": -29488242106,
+      "net_foreign_65d_formatted": "-Rp 29.5 M",
       "status": "Moderate Outflow",
       "status_id": "Outflow Asing",
       "badge_color": "rose",
@@ -1145,7 +1145,7 @@
         -445839570,
         0,
         530138673,
-        -35145327517
+        -13037801618
       ],
       "daily_prices": [
         2590,
@@ -1212,21 +1212,21 @@
         2370,
         2370,
         2380,
-        2230
+        2327
       ],
       "last_date": "2026-12-29"
     },
     "AKRA": {
       "ticker": "AKRA",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": 1559967669,
-      "net_foreign_1d_formatted": "+Rp 1.6 M",
-      "net_foreign_5d": 1618314248,
-      "net_foreign_5d_formatted": "+Rp 1.6 M",
-      "net_foreign_20d": -3912278782,
-      "net_foreign_20d_formatted": "-Rp 3.9 M",
-      "net_foreign_65d": 11480779532,
-      "net_foreign_65d_formatted": "+Rp 11.5 M",
+      "net_foreign_1d": -382129177,
+      "net_foreign_1d_formatted": "-Rp 382 Jt",
+      "net_foreign_5d": -323782598,
+      "net_foreign_5d_formatted": "-Rp 324 Jt",
+      "net_foreign_20d": -5854375628,
+      "net_foreign_20d_formatted": "-Rp 5.9 M",
+      "net_foreign_65d": 9538682686,
+      "net_foreign_65d_formatted": "+Rp 9.5 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -1429,7 +1429,7 @@
         -720647165,
         494191149,
         284802595,
-        1559967669
+        -382129177
       ],
       "daily_prices": [
         1460,
@@ -1496,21 +1496,21 @@
         1175,
         1200,
         1220,
-        1240
+        1215
       ],
       "last_date": "2026-12-29"
     },
     "AMMN": {
       "ticker": "AMMN",
       "foreign_participation_pct": 30.0,
-      "net_foreign_1d": -12855921126,
-      "net_foreign_1d_formatted": "-Rp 12.9 M",
-      "net_foreign_5d": -18398888108,
-      "net_foreign_5d_formatted": "-Rp 18.4 M",
-      "net_foreign_20d": 43982966268,
-      "net_foreign_20d_formatted": "+Rp 44.0 M",
-      "net_foreign_65d": 57143639565,
-      "net_foreign_65d_formatted": "+Rp 57.1 M",
+      "net_foreign_1d": -4856180861,
+      "net_foreign_1d_formatted": "-Rp 4.9 M",
+      "net_foreign_5d": -10399147843,
+      "net_foreign_5d_formatted": "-Rp 10.4 M",
+      "net_foreign_20d": 51982706533,
+      "net_foreign_20d_formatted": "+Rp 52.0 M",
+      "net_foreign_65d": 65143379830,
+      "net_foreign_65d_formatted": "+Rp 65.1 M",
       "status": "Moderate Outflow",
       "status_id": "Outflow Asing",
       "badge_color": "rose",
@@ -1713,7 +1713,7 @@
         -2999896508,
         -447700827,
         266739921,
-        -12855921126
+        -4856180861
       ],
       "daily_prices": [
         4530,
@@ -1780,21 +1780,21 @@
         3580,
         3560,
         3570,
-        3330
+        3483
       ],
       "last_date": "2026-12-29"
     },
     "AMRT": {
       "ticker": "AMRT",
       "foreign_participation_pct": 30.0,
-      "net_foreign_1d": 0,
-      "net_foreign_1d_formatted": "Rp 0",
-      "net_foreign_5d": 4301668126,
-      "net_foreign_5d_formatted": "+Rp 4.3 M",
-      "net_foreign_20d": 4064758895,
-      "net_foreign_20d_formatted": "+Rp 4.1 M",
-      "net_foreign_65d": 15892580627,
-      "net_foreign_65d_formatted": "+Rp 15.9 M",
+      "net_foreign_1d": 127977962,
+      "net_foreign_1d_formatted": "+Rp 128 Jt",
+      "net_foreign_5d": 4429646088,
+      "net_foreign_5d_formatted": "+Rp 4.4 M",
+      "net_foreign_20d": 4192736857,
+      "net_foreign_20d_formatted": "+Rp 4.2 M",
+      "net_foreign_65d": 16020558589,
+      "net_foreign_65d_formatted": "+Rp 16.0 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -1997,7 +1997,7 @@
         2096137590,
         557695047,
         -764395631,
-        0
+        127977962
       ],
       "daily_prices": [
         1330,
@@ -2064,21 +2064,21 @@
         1075,
         1085,
         1055,
-        1055
+        1063
       ],
       "last_date": "2026-12-29"
     },
     "ANTM": {
       "ticker": "ANTM",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -6787066000,
-      "net_foreign_1d_formatted": "-Rp 6.8 M",
-      "net_foreign_5d": -7688288599,
-      "net_foreign_5d_formatted": "-Rp 7.7 M",
-      "net_foreign_20d": -7448335051,
-      "net_foreign_20d_formatted": "-Rp 7.4 M",
-      "net_foreign_65d": -64716473664,
-      "net_foreign_65d_formatted": "-Rp 64.7 M",
+      "net_foreign_1d": -4852920111,
+      "net_foreign_1d_formatted": "-Rp 4.9 M",
+      "net_foreign_5d": -5754142710,
+      "net_foreign_5d_formatted": "-Rp 5.8 M",
+      "net_foreign_20d": -5514189162,
+      "net_foreign_20d_formatted": "-Rp 5.5 M",
+      "net_foreign_65d": -62782327775,
+      "net_foreign_65d_formatted": "-Rp 62.8 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -2281,7 +2281,7 @@
         -598806651,
         0,
         589163087,
-        -6787066000
+        -4852920111
       ],
       "daily_prices": [
         3100,
@@ -2348,21 +2348,21 @@
         2530,
         2530,
         2550,
-        2470
+        2493
       ],
       "last_date": "2026-12-29"
     },
     "ASII": {
       "ticker": "ASII",
       "foreign_participation_pct": 45.0,
-      "net_foreign_1d": -16145965061,
-      "net_foreign_1d_formatted": "-Rp 16.1 M",
-      "net_foreign_5d": -9598510570,
-      "net_foreign_5d_formatted": "-Rp 9.6 M",
-      "net_foreign_20d": -32837623615,
-      "net_foreign_20d_formatted": "-Rp 32.8 M",
-      "net_foreign_65d": 85684781498,
-      "net_foreign_65d_formatted": "+Rp 85.7 M",
+      "net_foreign_1d": -10878140096,
+      "net_foreign_1d_formatted": "-Rp 10.9 M",
+      "net_foreign_5d": -4330685605,
+      "net_foreign_5d_formatted": "-Rp 4.3 M",
+      "net_foreign_20d": -27569798650,
+      "net_foreign_20d_formatted": "-Rp 27.6 M",
+      "net_foreign_65d": 90952606463,
+      "net_foreign_65d_formatted": "+Rp 91.0 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -2565,7 +2565,7 @@
         -4947953097,
         6025316384,
         1291225719,
-        -16145965061
+        -10878140096
       ],
       "daily_prices": [
         4670,
@@ -2632,20 +2632,20 @@
         5600,
         5650,
         5675,
-        5500
+        5558
       ],
       "last_date": "2026-12-29"
     },
     "ASSA": {
       "ticker": "ASSA",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": 15262558,
-      "net_foreign_1d_formatted": "+Rp 15 Jt",
-      "net_foreign_5d": -22308318,
-      "net_foreign_5d_formatted": "-Rp 22 Jt",
-      "net_foreign_20d": -267270413,
-      "net_foreign_20d_formatted": "-Rp 267 Jt",
-      "net_foreign_65d": -2922287329,
+      "net_foreign_1d": 2525327,
+      "net_foreign_1d_formatted": "+Rp 3 Jt",
+      "net_foreign_5d": -35045549,
+      "net_foreign_5d_formatted": "-Rp 35 Jt",
+      "net_foreign_20d": -280007644,
+      "net_foreign_20d_formatted": "-Rp 280 Jt",
+      "net_foreign_65d": -2935024560,
       "net_foreign_65d_formatted": "-Rp 2.9 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -2849,7 +2849,7 @@
         6677954,
         -12804199,
         -12076347,
-        15262558
+        2525327
       ],
       "daily_prices": [
         585,
@@ -2916,20 +2916,20 @@
         464,
         460,
         456,
-        460
+        457
       ],
       "last_date": "2026-12-29"
     },
     "AUTO": {
       "ticker": "AUTO",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -14346738,
-      "net_foreign_1d_formatted": "-Rp 14 Jt",
-      "net_foreign_5d": -36278804,
-      "net_foreign_5d_formatted": "-Rp 36 Jt",
-      "net_foreign_20d": -951324109,
-      "net_foreign_20d_formatted": "-Rp 951 Jt",
-      "net_foreign_65d": -4079937645,
+      "net_foreign_1d": 0,
+      "net_foreign_1d_formatted": "Rp 0",
+      "net_foreign_5d": -21932066,
+      "net_foreign_5d_formatted": "-Rp 22 Jt",
+      "net_foreign_20d": -936977371,
+      "net_foreign_20d_formatted": "-Rp 937 Jt",
+      "net_foreign_65d": -4065590907,
       "net_foreign_65d_formatted": "-Rp 4.1 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -3133,7 +3133,7 @@
         -12775122,
         0,
         -27540085,
-        -14346738
+        0
       ],
       "daily_prices": [
         3300,
@@ -3200,21 +3200,21 @@
         2790,
         2790,
         2780,
-        2760
+        2780
       ],
       "last_date": "2026-12-29"
     },
     "BBCA": {
       "ticker": "BBCA",
       "foreign_participation_pct": 55.0,
-      "net_foreign_1d": -7534036211,
-      "net_foreign_1d_formatted": "-Rp 7.5 M",
-      "net_foreign_5d": -270206854,
-      "net_foreign_5d_formatted": "-Rp 270 Jt",
-      "net_foreign_20d": 51697179424,
-      "net_foreign_20d_formatted": "+Rp 51.7 M",
-      "net_foreign_65d": 279453811766,
-      "net_foreign_65d_formatted": "+Rp 279.5 M",
+      "net_foreign_1d": -5029695955,
+      "net_foreign_1d_formatted": "-Rp 5.0 M",
+      "net_foreign_5d": 2234133402,
+      "net_foreign_5d_formatted": "+Rp 2.2 M",
+      "net_foreign_20d": 54201519680,
+      "net_foreign_20d_formatted": "+Rp 54.2 M",
+      "net_foreign_65d": 281958152022,
+      "net_foreign_65d_formatted": "+Rp 282.0 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -3417,7 +3417,7 @@
         0,
         -9964957618,
         17228786975,
-        -7534036211
+        -5029695955
       ],
       "daily_prices": [
         6225,
@@ -3484,21 +3484,21 @@
         5975,
         5950,
         6000,
-        5975
+        5983
       ],
       "last_date": "2026-12-29"
     },
     "BBNI": {
       "ticker": "BBNI",
       "foreign_participation_pct": 42.0,
-      "net_foreign_1d": 5784807412,
-      "net_foreign_1d_formatted": "+Rp 5.8 M",
-      "net_foreign_5d": -333049107,
-      "net_foreign_5d_formatted": "-Rp 333 Jt",
-      "net_foreign_20d": -14388576536,
-      "net_foreign_20d_formatted": "-Rp 14.4 M",
-      "net_foreign_65d": -47684771467,
-      "net_foreign_65d_formatted": "-Rp 47.7 M",
+      "net_foreign_1d": 1267443302,
+      "net_foreign_1d_formatted": "+Rp 1.3 M",
+      "net_foreign_5d": -4850413217,
+      "net_foreign_5d_formatted": "-Rp 4.9 M",
+      "net_foreign_20d": -18905940646,
+      "net_foreign_20d_formatted": "-Rp 18.9 M",
+      "net_foreign_65d": -52202135577,
+      "net_foreign_65d_formatted": "-Rp 52.2 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -3701,7 +3701,7 @@
         0,
         -834214643,
         -2527175930,
-        5784807412
+        1267443302
       ],
       "daily_prices": [
         3460,
@@ -3768,21 +3768,21 @@
         3300,
         3290,
         3260,
-        3320
+        3273
       ],
       "last_date": "2026-12-29"
     },
     "BBRI": {
       "ticker": "BBRI",
       "foreign_participation_pct": 48.0,
-      "net_foreign_1d": 37819863882,
-      "net_foreign_1d_formatted": "+Rp 37.8 M",
-      "net_foreign_5d": -10252566471,
-      "net_foreign_5d_formatted": "-Rp 10.3 M",
-      "net_foreign_20d": 57243716047,
-      "net_foreign_20d_formatted": "+Rp 57.2 M",
-      "net_foreign_65d": -471319363379,
-      "net_foreign_65d_formatted": "-Rp 471.3 M",
+      "net_foreign_1d": 16624521063,
+      "net_foreign_1d_formatted": "+Rp 16.6 M",
+      "net_foreign_5d": -31447909290,
+      "net_foreign_5d_formatted": "-Rp 31.4 M",
+      "net_foreign_20d": 36048373228,
+      "net_foreign_20d_formatted": "+Rp 36.0 M",
+      "net_foreign_65d": -492514706198,
+      "net_foreign_65d_formatted": "-Rp 492.5 M",
       "status": "Moderate Outflow",
       "status_id": "Outflow Asing",
       "badge_color": "rose",
@@ -3985,7 +3985,7 @@
         -15990901740,
         10428192194,
         -6701340281,
-        37819863882
+        16624521063
       ],
       "daily_prices": [
         3140,
@@ -4052,7 +4052,7 @@
         2970,
         2990,
         2980,
-        3040
+        3007
       ],
       "last_date": "2026-12-29"
     },
@@ -4343,14 +4343,14 @@
     "BIRD": {
       "ticker": "BIRD",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -4002579,
-      "net_foreign_1d_formatted": "-Rp 4 Jt",
-      "net_foreign_5d": -44597039,
-      "net_foreign_5d_formatted": "-Rp 45 Jt",
-      "net_foreign_20d": -80375044,
-      "net_foreign_20d_formatted": "-Rp 80 Jt",
-      "net_foreign_65d": -488204016,
-      "net_foreign_65d_formatted": "-Rp 488 Jt",
+      "net_foreign_1d": 0,
+      "net_foreign_1d_formatted": "Rp 0",
+      "net_foreign_5d": -40594460,
+      "net_foreign_5d_formatted": "-Rp 41 Jt",
+      "net_foreign_20d": -76372465,
+      "net_foreign_20d_formatted": "-Rp 76 Jt",
+      "net_foreign_65d": -484201437,
+      "net_foreign_65d_formatted": "-Rp 484 Jt",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -4553,7 +4553,7 @@
         -29308226,
         -11286234,
         0,
-        -4002579
+        0
       ],
       "daily_prices": [
         1575,
@@ -4620,20 +4620,20 @@
         1410,
         1400,
         1400,
-        1395
+        1400
       ],
       "last_date": "2026-12-29"
     },
     "BJBR": {
       "ticker": "BJBR",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": 7621019,
-      "net_foreign_1d_formatted": "+Rp 8 Jt",
-      "net_foreign_5d": -1733469,
-      "net_foreign_5d_formatted": "-Rp 2 Jt",
-      "net_foreign_20d": -57212509,
-      "net_foreign_20d_formatted": "-Rp 57 Jt",
-      "net_foreign_65d": -1123538914,
+      "net_foreign_1d": 0,
+      "net_foreign_1d_formatted": "Rp 0",
+      "net_foreign_5d": -9354488,
+      "net_foreign_5d_formatted": "-Rp 9 Jt",
+      "net_foreign_20d": -64833528,
+      "net_foreign_20d_formatted": "-Rp 65 Jt",
+      "net_foreign_65d": -1131159933,
       "net_foreign_65d_formatted": "-Rp 1.1 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -4837,7 +4837,7 @@
         -9750142,
         -13404254,
         0,
-        7621019
+        0
       ],
       "daily_prices": [
         755,
@@ -4904,20 +4904,20 @@
         715,
         710,
         710,
-        715
+        710
       ],
       "last_date": "2026-12-29"
     },
     "BJTM": {
       "ticker": "BJTM",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": 22167783,
-      "net_foreign_1d_formatted": "+Rp 22 Jt",
-      "net_foreign_5d": 14702910,
-      "net_foreign_5d_formatted": "+Rp 15 Jt",
-      "net_foreign_20d": -27742402,
-      "net_foreign_20d_formatted": "-Rp 28 Jt",
-      "net_foreign_65d": -1314650504,
+      "net_foreign_1d": 1464195,
+      "net_foreign_1d_formatted": "+Rp 1 Jt",
+      "net_foreign_5d": -6000678,
+      "net_foreign_5d_formatted": "-Rp 6 Jt",
+      "net_foreign_20d": -48445990,
+      "net_foreign_20d_formatted": "-Rp 48 Jt",
+      "net_foreign_65d": -1335354092,
       "net_foreign_65d_formatted": "-Rp 1.3 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -5121,7 +5121,7 @@
         3724096,
         -7075494,
         4440422,
-        22167783
+        1464195
       ],
       "daily_prices": [
         510,
@@ -5188,21 +5188,21 @@
         500,
         498,
         500,
-        505
+        500
       ],
       "last_date": "2026-12-29"
     },
     "BMRI": {
       "ticker": "BMRI",
       "foreign_participation_pct": 45.0,
-      "net_foreign_1d": 9155101511,
-      "net_foreign_1d_formatted": "+Rp 9.2 M",
-      "net_foreign_5d": 34262150528,
-      "net_foreign_5d_formatted": "+Rp 34.3 M",
-      "net_foreign_20d": 101479031881,
-      "net_foreign_20d_formatted": "+Rp 101.5 M",
-      "net_foreign_65d": -196991829928,
-      "net_foreign_65d_formatted": "-Rp 197.0 M",
+      "net_foreign_1d": 2022599278,
+      "net_foreign_1d_formatted": "+Rp 2.0 M",
+      "net_foreign_5d": 27129648295,
+      "net_foreign_5d_formatted": "+Rp 27.1 M",
+      "net_foreign_20d": 94346529648,
+      "net_foreign_20d_formatted": "+Rp 94.3 M",
+      "net_foreign_65d": -204124332161,
+      "net_foreign_65d_formatted": "-Rp 204.1 M",
       "status": "Moderate Inflow",
       "status_id": "Inflow Asing",
       "badge_color": "emerald",
@@ -5405,7 +5405,7 @@
         2795707618,
         -1585937344,
         3827551375,
-        9155101511
+        2022599278
       ],
       "daily_prices": [
         4020,
@@ -5472,21 +5472,21 @@
         3960,
         3950,
         3970,
-        4000
+        3977
       ],
       "last_date": "2026-12-29"
     },
     "BREN": {
       "ticker": "BREN",
       "foreign_participation_pct": 20.0,
-      "net_foreign_1d": 6117704344,
-      "net_foreign_1d_formatted": "+Rp 6.1 M",
-      "net_foreign_5d": 21539379321,
-      "net_foreign_5d_formatted": "+Rp 21.5 M",
-      "net_foreign_20d": 14446449999,
-      "net_foreign_20d_formatted": "+Rp 14.4 M",
-      "net_foreign_65d": 25407103711,
-      "net_foreign_65d_formatted": "+Rp 25.4 M",
+      "net_foreign_1d": 1497452022,
+      "net_foreign_1d_formatted": "+Rp 1.5 M",
+      "net_foreign_5d": 16919126999,
+      "net_foreign_5d_formatted": "+Rp 16.9 M",
+      "net_foreign_20d": 9826197677,
+      "net_foreign_20d_formatted": "+Rp 9.8 M",
+      "net_foreign_65d": 20786851389,
+      "net_foreign_65d_formatted": "+Rp 20.8 M",
       "status": "Moderate Inflow",
       "status_id": "Inflow Asing",
       "badge_color": "emerald",
@@ -5689,7 +5689,7 @@
         5141387958,
         -19868494438,
         3410003677,
-        6117704344
+        1497452022
       ],
       "daily_prices": [
         3030,
@@ -5756,21 +5756,21 @@
         2920,
         2740,
         2790,
-        2870
+        2810
       ],
       "last_date": "2026-12-29"
     },
     "BRIS": {
       "ticker": "BRIS",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": 196495342,
-      "net_foreign_1d_formatted": "+Rp 196 Jt",
-      "net_foreign_5d": 124571511,
-      "net_foreign_5d_formatted": "+Rp 125 Jt",
-      "net_foreign_20d": 76744086,
-      "net_foreign_20d_formatted": "+Rp 77 Jt",
-      "net_foreign_65d": -120008374,
-      "net_foreign_65d_formatted": "-Rp 120 Jt",
+      "net_foreign_1d": 262409653,
+      "net_foreign_1d_formatted": "+Rp 262 Jt",
+      "net_foreign_5d": 190485822,
+      "net_foreign_5d_formatted": "+Rp 190 Jt",
+      "net_foreign_20d": 142658397,
+      "net_foreign_20d_formatted": "+Rp 143 Jt",
+      "net_foreign_65d": -54094063,
+      "net_foreign_65d_formatted": "-Rp 54 Jt",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -5973,7 +5973,7 @@
         -1541339888,
         -450193785,
         -109902053,
-        196495342
+        262409653
       ],
       "daily_prices": [
         1510,
@@ -6040,21 +6040,21 @@
         1065,
         1050,
         1045,
-        1050
+        1052
       ],
       "last_date": "2026-12-29"
     },
     "BRPT": {
       "ticker": "BRPT",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -4779170476,
-      "net_foreign_1d_formatted": "-Rp 4.8 M",
-      "net_foreign_5d": 38085243715,
-      "net_foreign_5d_formatted": "+Rp 38.1 M",
-      "net_foreign_20d": -135912546792,
-      "net_foreign_20d_formatted": "-Rp 135.9 M",
-      "net_foreign_65d": -99579391823,
-      "net_foreign_65d_formatted": "-Rp 99.6 M",
+      "net_foreign_1d": -2682326449,
+      "net_foreign_1d_formatted": "-Rp 2.7 M",
+      "net_foreign_5d": 40182087742,
+      "net_foreign_5d_formatted": "+Rp 40.2 M",
+      "net_foreign_20d": -133815702765,
+      "net_foreign_20d_formatted": "-Rp 133.8 M",
+      "net_foreign_65d": -97482547796,
+      "net_foreign_65d_formatted": "-Rp 97.5 M",
       "status": "Moderate Inflow",
       "status_id": "Inflow Asing",
       "badge_color": "emerald",
@@ -6257,7 +6257,7 @@
         49098079030,
         -24121439265,
         0,
-        -4779170476
+        -2682326449
       ],
       "daily_prices": [
         1475,
@@ -6324,20 +6324,20 @@
         700,
         665,
         665,
-        650
+        657
       ],
       "last_date": "2026-12-29"
     },
     "BSDE": {
       "ticker": "BSDE",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": 0,
-      "net_foreign_1d_formatted": "Rp 0",
-      "net_foreign_5d": 86185456,
-      "net_foreign_5d_formatted": "+Rp 86 Jt",
-      "net_foreign_20d": -4964601480,
+      "net_foreign_1d": -6855124,
+      "net_foreign_1d_formatted": "-Rp 7 Jt",
+      "net_foreign_5d": 79330332,
+      "net_foreign_5d_formatted": "+Rp 79 Jt",
+      "net_foreign_20d": -4971456604,
       "net_foreign_20d_formatted": "-Rp 5.0 M",
-      "net_foreign_65d": -9499114665,
+      "net_foreign_65d": -9505969789,
       "net_foreign_65d_formatted": "-Rp 9.5 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -6541,7 +6541,7 @@
         -95771437,
         12722485,
         -28446817,
-        0
+        -6855124
       ],
       "daily_prices": [
         550,
@@ -6608,21 +6608,21 @@
         376,
         378,
         376,
-        376
+        375
       ],
       "last_date": "2026-12-29"
     },
     "BUKA": {
       "ticker": "BUKA",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -864964042,
-      "net_foreign_1d_formatted": "-Rp 865 Jt",
-      "net_foreign_5d": -946196696,
-      "net_foreign_5d_formatted": "-Rp 946 Jt",
-      "net_foreign_20d": -2223690283,
-      "net_foreign_20d_formatted": "-Rp 2.2 M",
-      "net_foreign_65d": -928120812,
-      "net_foreign_65d_formatted": "-Rp 928 Jt",
+      "net_foreign_1d": -415609883,
+      "net_foreign_1d_formatted": "-Rp 416 Jt",
+      "net_foreign_5d": -496842537,
+      "net_foreign_5d_formatted": "-Rp 497 Jt",
+      "net_foreign_20d": -1774336124,
+      "net_foreign_20d_formatted": "-Rp 1.8 M",
+      "net_foreign_65d": -478766653,
+      "net_foreign_65d_formatted": "-Rp 479 Jt",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -6825,7 +6825,7 @@
         -369018984,
         0,
         287786330,
-        -864964042
+        -415609883
       ],
       "daily_prices": [
         103,
@@ -6892,21 +6892,21 @@
         94,
         94,
         95,
-        90
+        93
       ],
       "last_date": "2026-12-29"
     },
     "CPIN": {
       "ticker": "CPIN",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -144014138,
-      "net_foreign_1d_formatted": "-Rp 144 Jt",
-      "net_foreign_5d": 641595406,
-      "net_foreign_5d_formatted": "+Rp 642 Jt",
-      "net_foreign_20d": -141632691,
-      "net_foreign_20d_formatted": "-Rp 142 Jt",
-      "net_foreign_65d": -17191709823,
-      "net_foreign_65d_formatted": "-Rp 17.2 M",
+      "net_foreign_1d": 341316526,
+      "net_foreign_1d_formatted": "+Rp 341 Jt",
+      "net_foreign_5d": 1126926070,
+      "net_foreign_5d_formatted": "+Rp 1.1 M",
+      "net_foreign_20d": 343697973,
+      "net_foreign_20d_formatted": "+Rp 344 Jt",
+      "net_foreign_65d": -16706379159,
+      "net_foreign_65d_formatted": "-Rp 16.7 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -7109,7 +7109,7 @@
         -66464916,
         -201635181,
         94458819,
-        -144014138
+        341316526
       ],
       "daily_prices": [
         2990,
@@ -7176,21 +7176,21 @@
         2140,
         2120,
         2130,
-        2120
+        2153
       ],
       "last_date": "2026-12-29"
     },
     "CTRA": {
       "ticker": "CTRA",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -20353952,
-      "net_foreign_1d_formatted": "-Rp 20 Jt",
-      "net_foreign_5d": 32543138,
-      "net_foreign_5d_formatted": "+Rp 33 Jt",
-      "net_foreign_20d": -9294837982,
+      "net_foreign_1d": 13672099,
+      "net_foreign_1d_formatted": "+Rp 14 Jt",
+      "net_foreign_5d": 66569189,
+      "net_foreign_5d_formatted": "+Rp 67 Jt",
+      "net_foreign_20d": -9260811931,
       "net_foreign_20d_formatted": "-Rp 9.3 M",
-      "net_foreign_65d": -14352981704,
-      "net_foreign_65d_formatted": "-Rp 14.4 M",
+      "net_foreign_65d": -14318955653,
+      "net_foreign_65d_formatted": "-Rp 14.3 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -7393,7 +7393,7 @@
         -144572408,
         24348847,
         46747467,
-        -20353952
+        13672099
       ],
       "daily_prices": [
         555,
@@ -7460,21 +7460,21 @@
         438,
         440,
         442,
-        440
+        443
       ],
       "last_date": "2026-12-29"
     },
     "EMTK": {
       "ticker": "EMTK",
       "foreign_participation_pct": 20.0,
-      "net_foreign_1d": 0,
-      "net_foreign_1d_formatted": "Rp 0",
-      "net_foreign_5d": -812936894,
-      "net_foreign_5d_formatted": "-Rp 813 Jt",
-      "net_foreign_20d": -900825731,
-      "net_foreign_20d_formatted": "-Rp 901 Jt",
-      "net_foreign_65d": -16968287622,
-      "net_foreign_65d_formatted": "-Rp 17.0 M",
+      "net_foreign_1d": 19083236,
+      "net_foreign_1d_formatted": "+Rp 19 Jt",
+      "net_foreign_5d": -793853658,
+      "net_foreign_5d_formatted": "-Rp 794 Jt",
+      "net_foreign_20d": -881742495,
+      "net_foreign_20d_formatted": "-Rp 882 Jt",
+      "net_foreign_65d": -16949204386,
+      "net_foreign_65d_formatted": "-Rp 16.9 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -7677,7 +7677,7 @@
         -349097244,
         -58760969,
         -177067431,
-        0
+        19083236
       ],
       "daily_prices": [
         408,
@@ -7744,21 +7744,21 @@
         236,
         234,
         228,
-        228
+        229
       ],
       "last_date": "2026-12-29"
     },
     "ERAA": {
       "ticker": "ERAA",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": 127274558,
-      "net_foreign_1d_formatted": "+Rp 127 Jt",
-      "net_foreign_5d": 212374637,
-      "net_foreign_5d_formatted": "+Rp 212 Jt",
-      "net_foreign_20d": -1275273926,
-      "net_foreign_20d_formatted": "-Rp 1.3 M",
-      "net_foreign_65d": -40689949177,
-      "net_foreign_65d_formatted": "-Rp 40.7 M",
+      "net_foreign_1d": -21002699,
+      "net_foreign_1d_formatted": "-Rp 21 Jt",
+      "net_foreign_5d": 64097380,
+      "net_foreign_5d_formatted": "+Rp 64 Jt",
+      "net_foreign_20d": -1423551183,
+      "net_foreign_20d_formatted": "-Rp 1.4 M",
+      "net_foreign_65d": -40838226434,
+      "net_foreign_65d_formatted": "-Rp 40.8 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -7961,7 +7961,7 @@
         -99924281,
         0,
         107389821,
-        127274558
+        -21002699
       ],
       "daily_prices": [
         610,
@@ -8028,21 +8028,21 @@
         466,
         466,
         468,
-        472
+        467
       ],
       "last_date": "2026-12-29"
     },
     "EXCL": {
       "ticker": "EXCL",
       "foreign_participation_pct": 30.0,
-      "net_foreign_1d": 2852082202,
-      "net_foreign_1d_formatted": "+Rp 2.9 M",
-      "net_foreign_5d": 1116445118,
-      "net_foreign_5d_formatted": "+Rp 1.1 M",
-      "net_foreign_20d": 13312109639,
-      "net_foreign_20d_formatted": "+Rp 13.3 M",
-      "net_foreign_65d": 34757016022,
-      "net_foreign_65d_formatted": "+Rp 34.8 M",
+      "net_foreign_1d": 690019888,
+      "net_foreign_1d_formatted": "+Rp 690 Jt",
+      "net_foreign_5d": -1045617196,
+      "net_foreign_5d_formatted": "-Rp 1.0 M",
+      "net_foreign_20d": 11150047325,
+      "net_foreign_20d_formatted": "+Rp 11.2 M",
+      "net_foreign_65d": 32594953708,
+      "net_foreign_65d_formatted": "+Rp 32.6 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -8245,7 +8245,7 @@
         0,
         84236111,
         -1332118165,
-        2852082202
+        690019888
       ],
       "daily_prices": [
         2310,
@@ -8312,21 +8312,21 @@
         1805,
         1815,
         1780,
-        1860
+        1800
       ],
       "last_date": "2026-12-29"
     },
     "GOTO": {
       "ticker": "GOTO",
       "foreign_participation_pct": 35.0,
-      "net_foreign_1d": 0,
-      "net_foreign_1d_formatted": "Rp 0",
-      "net_foreign_5d": 7760871563,
-      "net_foreign_5d_formatted": "+Rp 7.8 M",
-      "net_foreign_20d": -14350880440,
-      "net_foreign_20d_formatted": "-Rp 14.4 M",
-      "net_foreign_65d": 161033971317,
-      "net_foreign_65d_formatted": "+Rp 161.0 M",
+      "net_foreign_1d": -2327123461,
+      "net_foreign_1d_formatted": "-Rp 2.3 M",
+      "net_foreign_5d": 5433748102,
+      "net_foreign_5d_formatted": "+Rp 5.4 M",
+      "net_foreign_20d": -16678003901,
+      "net_foreign_20d_formatted": "-Rp 16.7 M",
+      "net_foreign_65d": 158706847856,
+      "net_foreign_65d_formatted": "+Rp 158.7 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -8529,7 +8529,7 @@
         0,
         7760871563,
         0,
-        0
+        -2327123461
       ],
       "daily_prices": [
         43,
@@ -8603,13 +8603,13 @@
     "HEAL": {
       "ticker": "HEAL",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -21017484,
-      "net_foreign_1d_formatted": "-Rp 21 Jt",
-      "net_foreign_5d": 17173038,
-      "net_foreign_5d_formatted": "+Rp 17 Jt",
-      "net_foreign_20d": 4082093553,
+      "net_foreign_1d": -7047529,
+      "net_foreign_1d_formatted": "-Rp 7 Jt",
+      "net_foreign_5d": 31142993,
+      "net_foreign_5d_formatted": "+Rp 31 Jt",
+      "net_foreign_20d": 4096063508,
       "net_foreign_20d_formatted": "+Rp 4.1 M",
-      "net_foreign_65d": 2321593499,
+      "net_foreign_65d": 2335563454,
       "net_foreign_65d_formatted": "+Rp 2.3 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -8813,7 +8813,7 @@
         -13205449,
         -4531157,
         -7389308,
-        -21017484
+        -7047529
       ],
       "daily_prices": [
         630,
@@ -8880,20 +8880,20 @@
         458,
         456,
         452,
-        448
+        451
       ],
       "last_date": "2026-12-29"
     },
     "HEXA": {
       "ticker": "HEXA",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -1862959,
-      "net_foreign_1d_formatted": "-Rp 2 Jt",
-      "net_foreign_5d": -3114135,
-      "net_foreign_5d_formatted": "-Rp 3 Jt",
-      "net_foreign_20d": -71491807,
-      "net_foreign_20d_formatted": "-Rp 71 Jt",
-      "net_foreign_65d": -1907706729,
+      "net_foreign_1d": -622429,
+      "net_foreign_1d_formatted": "-Rp 622,429",
+      "net_foreign_5d": -1873605,
+      "net_foreign_5d_formatted": "-Rp 2 Jt",
+      "net_foreign_20d": -70251277,
+      "net_foreign_20d_formatted": "-Rp 70 Jt",
+      "net_foreign_65d": -1906466199,
       "net_foreign_65d_formatted": "-Rp 1.9 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -9097,7 +9097,7 @@
         -2310510,
         -1691975,
         0,
-        -1862959
+        -622429
       ],
       "daily_prices": [
         3630,
@@ -9164,21 +9164,21 @@
         2890,
         2880,
         2880,
-        2870
+        2877
       ],
       "last_date": "2026-12-29"
     },
     "HRUM": {
       "ticker": "HRUM",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -450889808,
-      "net_foreign_1d_formatted": "-Rp 451 Jt",
-      "net_foreign_5d": -557545366,
-      "net_foreign_5d_formatted": "-Rp 558 Jt",
-      "net_foreign_20d": -994950042,
-      "net_foreign_20d_formatted": "-Rp 995 Jt",
-      "net_foreign_65d": -6110233473,
-      "net_foreign_65d_formatted": "-Rp 6.1 M",
+      "net_foreign_1d": -231377664,
+      "net_foreign_1d_formatted": "-Rp 231 Jt",
+      "net_foreign_5d": -338033222,
+      "net_foreign_5d_formatted": "-Rp 338 Jt",
+      "net_foreign_20d": -775437898,
+      "net_foreign_20d_formatted": "-Rp 775 Jt",
+      "net_foreign_65d": -5890721329,
+      "net_foreign_65d_formatted": "-Rp 5.9 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -9381,7 +9381,7 @@
         -60610721,
         29791107,
         -31289727,
-        -450889808
+        -231377664
       ],
       "daily_prices": [
         885,
@@ -9448,21 +9448,21 @@
         600,
         605,
         600,
-        570
+        585
       ],
       "last_date": "2026-12-29"
     },
     "ICBP": {
       "ticker": "ICBP",
       "foreign_participation_pct": 35.0,
-      "net_foreign_1d": 974027107,
-      "net_foreign_1d_formatted": "+Rp 974 Jt",
-      "net_foreign_5d": 3009670633,
-      "net_foreign_5d_formatted": "+Rp 3.0 M",
-      "net_foreign_20d": -5011470,
-      "net_foreign_20d_formatted": "-Rp 5 Jt",
-      "net_foreign_65d": 4430591814,
-      "net_foreign_65d_formatted": "+Rp 4.4 M",
+      "net_foreign_1d": 212855798,
+      "net_foreign_1d_formatted": "+Rp 213 Jt",
+      "net_foreign_5d": 2248499324,
+      "net_foreign_5d_formatted": "+Rp 2.2 M",
+      "net_foreign_20d": -766182779,
+      "net_foreign_20d_formatted": "-Rp 766 Jt",
+      "net_foreign_65d": 3669420505,
+      "net_foreign_65d_formatted": "+Rp 3.7 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -9665,7 +9665,7 @@
         656542127,
         0,
         -317129851,
-        974027107
+        212855798
       ],
       "daily_prices": [
         6650,
@@ -9732,21 +9732,21 @@
         6925,
         6925,
         6875,
-        7025
+        6908
       ],
       "last_date": "2026-12-29"
     },
     "INCO": {
       "ticker": "INCO",
       "foreign_participation_pct": 35.0,
-      "net_foreign_1d": 1238562254,
-      "net_foreign_1d_formatted": "+Rp 1.2 M",
-      "net_foreign_5d": 1637354360,
-      "net_foreign_5d_formatted": "+Rp 1.6 M",
-      "net_foreign_20d": 21719674431,
-      "net_foreign_20d_formatted": "+Rp 21.7 M",
-      "net_foreign_65d": 3541643272,
-      "net_foreign_65d_formatted": "+Rp 3.5 M",
+      "net_foreign_1d": -1045591196,
+      "net_foreign_1d_formatted": "-Rp 1.0 M",
+      "net_foreign_5d": -646799090,
+      "net_foreign_5d_formatted": "-Rp 647 Jt",
+      "net_foreign_20d": 19435520981,
+      "net_foreign_20d_formatted": "+Rp 19.4 M",
+      "net_foreign_65d": 1257489822,
+      "net_foreign_65d_formatted": "+Rp 1.3 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -9949,7 +9949,7 @@
         1518593155,
         -360036187,
         -227132818,
-        1238562254
+        -1045591196
       ],
       "daily_prices": [
         4400,
@@ -10016,20 +10016,20 @@
         3610,
         3580,
         3550,
-        3600
+        3507
       ],
       "last_date": "2026-12-29"
     },
     "INDF": {
       "ticker": "INDF",
       "foreign_participation_pct": 32.0,
-      "net_foreign_1d": -82737678,
-      "net_foreign_1d_formatted": "-Rp 83 Jt",
-      "net_foreign_5d": -819914590,
-      "net_foreign_5d_formatted": "-Rp 820 Jt",
-      "net_foreign_20d": 8201620447,
+      "net_foreign_1d": -55221635,
+      "net_foreign_1d_formatted": "-Rp 55 Jt",
+      "net_foreign_5d": -792398547,
+      "net_foreign_5d_formatted": "-Rp 792 Jt",
+      "net_foreign_20d": 8229136490,
       "net_foreign_20d_formatted": "+Rp 8.2 M",
-      "net_foreign_65d": -8523224677,
+      "net_foreign_65d": -8495708634,
       "net_foreign_65d_formatted": "-Rp 8.5 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -10233,7 +10233,7 @@
         -159482062,
         0,
         606252414,
-        -82737678
+        -55221635
       ],
       "daily_prices": [
         6650,
@@ -10300,21 +10300,21 @@
         7250,
         7250,
         7300,
-        7275
+        7283
       ],
       "last_date": "2026-12-29"
     },
     "INDY": {
       "ticker": "INDY",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -2778872173,
-      "net_foreign_1d_formatted": "-Rp 2.8 M",
-      "net_foreign_5d": -2838053563,
-      "net_foreign_5d_formatted": "-Rp 2.8 M",
-      "net_foreign_20d": -2071291745,
-      "net_foreign_20d_formatted": "-Rp 2.1 M",
-      "net_foreign_65d": -34996531168,
-      "net_foreign_65d_formatted": "-Rp 35.0 M",
+      "net_foreign_1d": -2180708902,
+      "net_foreign_1d_formatted": "-Rp 2.2 M",
+      "net_foreign_5d": -2239890292,
+      "net_foreign_5d_formatted": "-Rp 2.2 M",
+      "net_foreign_20d": -1473128474,
+      "net_foreign_20d_formatted": "-Rp 1.5 M",
+      "net_foreign_65d": -34398367897,
+      "net_foreign_65d_formatted": "-Rp 34.4 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -10517,7 +10517,7 @@
         763011366,
         -549467342,
         -507145154,
-        -2778872173
+        -2180708902
       ],
       "daily_prices": [
         2640,
@@ -10584,21 +10584,21 @@
         1450,
         1430,
         1400,
-        1305
+        1327
       ],
       "last_date": "2026-12-29"
     },
     "INKP": {
       "ticker": "INKP",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -67815861,
-      "net_foreign_1d_formatted": "-Rp 68 Jt",
-      "net_foreign_5d": 606227591,
-      "net_foreign_5d_formatted": "+Rp 606 Jt",
-      "net_foreign_20d": -3892897684,
-      "net_foreign_20d_formatted": "-Rp 3.9 M",
-      "net_foreign_65d": -23271547047,
-      "net_foreign_65d_formatted": "-Rp 23.3 M",
+      "net_foreign_1d": 45539617,
+      "net_foreign_1d_formatted": "+Rp 46 Jt",
+      "net_foreign_5d": 719583069,
+      "net_foreign_5d_formatted": "+Rp 720 Jt",
+      "net_foreign_20d": -3779542206,
+      "net_foreign_20d_formatted": "-Rp 3.8 M",
+      "net_foreign_65d": -23158191569,
+      "net_foreign_65d_formatted": "-Rp 23.2 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -10801,7 +10801,7 @@
         0,
         1145392265,
         0,
-        -67815861
+        45539617
       ],
       "daily_prices": [
         7975,
@@ -10868,21 +10868,21 @@
         5575,
         5750,
         5750,
-        5725
+        5767
       ],
       "last_date": "2026-12-29"
     },
     "ISAT": {
       "ticker": "ISAT",
       "foreign_participation_pct": 35.0,
-      "net_foreign_1d": 1145279130,
-      "net_foreign_1d_formatted": "+Rp 1.1 M",
-      "net_foreign_5d": 3335695646,
-      "net_foreign_5d_formatted": "+Rp 3.3 M",
-      "net_foreign_20d": 3397877786,
-      "net_foreign_20d_formatted": "+Rp 3.4 M",
-      "net_foreign_65d": -26247126392,
-      "net_foreign_65d_formatted": "-Rp 26.2 M",
+      "net_foreign_1d": 283252071,
+      "net_foreign_1d_formatted": "+Rp 283 Jt",
+      "net_foreign_5d": 2473668587,
+      "net_foreign_5d_formatted": "+Rp 2.5 M",
+      "net_foreign_20d": 2535850727,
+      "net_foreign_20d_formatted": "+Rp 2.5 M",
+      "net_foreign_65d": -27109153451,
+      "net_foreign_65d_formatted": "-Rp 27.1 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -11085,7 +11085,7 @@
         0,
         591244145,
         2238899642,
-        1145279130
+        283252071
       ],
       "daily_prices": [
         2240,
@@ -11152,21 +11152,21 @@
         1330,
         1340,
         1380,
-        1400
+        1385
       ],
       "last_date": "2026-12-29"
     },
     "ITMG": {
       "ticker": "ITMG",
       "foreign_participation_pct": 32.0,
-      "net_foreign_1d": -2210672907,
-      "net_foreign_1d_formatted": "-Rp 2.2 M",
-      "net_foreign_5d": -2131910248,
-      "net_foreign_5d_formatted": "-Rp 2.1 M",
-      "net_foreign_20d": -1246569385,
-      "net_foreign_20d_formatted": "-Rp 1.2 M",
-      "net_foreign_65d": -24670700907,
-      "net_foreign_65d_formatted": "-Rp 24.7 M",
+      "net_foreign_1d": -1278885521,
+      "net_foreign_1d_formatted": "-Rp 1.3 M",
+      "net_foreign_5d": -1200122862,
+      "net_foreign_5d_formatted": "-Rp 1.2 M",
+      "net_foreign_20d": -314781999,
+      "net_foreign_20d_formatted": "-Rp 315 Jt",
+      "net_foreign_65d": -23738913521,
+      "net_foreign_65d_formatted": "-Rp 23.7 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -11369,7 +11369,7 @@
         -103192485,
         0,
         0,
-        -2210672907
+        -1278885521
       ],
       "daily_prices": [
         25625,
@@ -11436,20 +11436,20 @@
         24925,
         24925,
         24925,
-        24225
+        24525
       ],
       "last_date": "2026-12-29"
     },
     "KLBF": {
       "ticker": "KLBF",
       "foreign_participation_pct": 32.0,
-      "net_foreign_1d": -133663185,
-      "net_foreign_1d_formatted": "-Rp 134 Jt",
-      "net_foreign_5d": -579284230,
-      "net_foreign_5d_formatted": "-Rp 579 Jt",
-      "net_foreign_20d": 598997257,
-      "net_foreign_20d_formatted": "+Rp 599 Jt",
-      "net_foreign_65d": 2750382880,
+      "net_foreign_1d": -89299193,
+      "net_foreign_1d_formatted": "-Rp 89 Jt",
+      "net_foreign_5d": -534920238,
+      "net_foreign_5d_formatted": "-Rp 535 Jt",
+      "net_foreign_20d": 643361249,
+      "net_foreign_20d_formatted": "+Rp 643 Jt",
+      "net_foreign_65d": 2794746872,
       "net_foreign_65d_formatted": "+Rp 2.8 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -11653,7 +11653,7 @@
         645452026,
         0,
         292080774,
-        -133663185
+        -89299193
       ],
       "daily_prices": [
         720,
@@ -11720,21 +11720,21 @@
         775,
         775,
         785,
-        780
+        782
       ],
       "last_date": "2026-12-29"
     },
     "MAPI": {
       "ticker": "MAPI",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -207400252,
-      "net_foreign_1d_formatted": "-Rp 207 Jt",
-      "net_foreign_5d": -375283870,
-      "net_foreign_5d_formatted": "-Rp 375 Jt",
-      "net_foreign_20d": -5819407174,
+      "net_foreign_1d": -139030740,
+      "net_foreign_1d_formatted": "-Rp 139 Jt",
+      "net_foreign_5d": -306914358,
+      "net_foreign_5d_formatted": "-Rp 307 Jt",
+      "net_foreign_20d": -5751037662,
       "net_foreign_20d_formatted": "-Rp 5.8 M",
-      "net_foreign_65d": -5606209415,
-      "net_foreign_65d_formatted": "-Rp 5.6 M",
+      "net_foreign_65d": -5537839903,
+      "net_foreign_65d_formatted": "-Rp 5.5 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -11937,7 +11937,7 @@
         78581388,
         -68872338,
         274283095,
-        -207400252
+        -139030740
       ],
       "daily_prices": [
         1550,
@@ -12004,21 +12004,21 @@
         900,
         895,
         920,
-        905
+        910
       ],
       "last_date": "2026-12-29"
     },
     "MBMA": {
       "ticker": "MBMA",
       "foreign_participation_pct": 25.0,
-      "net_foreign_1d": -5643883984,
-      "net_foreign_1d_formatted": "-Rp 5.6 M",
-      "net_foreign_5d": -5990247705,
-      "net_foreign_5d_formatted": "-Rp 6.0 M",
-      "net_foreign_20d": 18716550007,
-      "net_foreign_20d_formatted": "+Rp 18.7 M",
-      "net_foreign_65d": 44734420316,
-      "net_foreign_65d_formatted": "+Rp 44.7 M",
+      "net_foreign_1d": -2414611111,
+      "net_foreign_1d_formatted": "-Rp 2.4 M",
+      "net_foreign_5d": -2760974832,
+      "net_foreign_5d_formatted": "-Rp 2.8 M",
+      "net_foreign_20d": 21945822880,
+      "net_foreign_20d_formatted": "+Rp 21.9 M",
+      "net_foreign_65d": 47963693189,
+      "net_foreign_65d_formatted": "+Rp 48.0 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -12221,7 +12221,7 @@
         253418779,
         0,
         0,
-        -5643883984
+        -2414611111
       ],
       "daily_prices": [
         496,
@@ -12288,24 +12288,24 @@
         384,
         384,
         384,
-        358
+        373
       ],
       "last_date": "2026-12-29"
     },
     "MDKA": {
       "ticker": "MDKA",
       "foreign_participation_pct": 30.0,
-      "net_foreign_1d": -9750175000,
-      "net_foreign_1d_formatted": "-Rp 9.8 M",
-      "net_foreign_5d": -11822404711,
-      "net_foreign_5d_formatted": "-Rp 11.8 M",
-      "net_foreign_20d": 25904126416,
-      "net_foreign_20d_formatted": "+Rp 25.9 M",
-      "net_foreign_65d": -74387519309,
-      "net_foreign_65d_formatted": "-Rp 74.4 M",
-      "status": "Moderate Outflow",
-      "status_id": "Outflow Asing",
-      "badge_color": "rose",
+      "net_foreign_1d": -4206513311,
+      "net_foreign_1d_formatted": "-Rp 4.2 M",
+      "net_foreign_5d": -6278743022,
+      "net_foreign_5d_formatted": "-Rp 6.3 M",
+      "net_foreign_20d": 31447788105,
+      "net_foreign_20d_formatted": "+Rp 31.4 M",
+      "net_foreign_65d": -68843857620,
+      "net_foreign_65d_formatted": "-Rp 68.8 M",
+      "status": "Neutral",
+      "status_id": "Netral / Rotasi Normal",
+      "badge_color": "slate",
       "dates": [
         "28 Sep",
         "29 Sep",
@@ -12505,7 +12505,7 @@
         104709037,
         108769373,
         -476030342,
-        -9750175000
+        -4206513311
       ],
       "daily_prices": [
         2920,
@@ -12572,21 +12572,21 @@
         1820,
         1825,
         1800,
-        1675
+        1748
       ],
       "last_date": "2026-12-29"
     },
     "MEDC": {
       "ticker": "MEDC",
       "foreign_participation_pct": 28.0,
-      "net_foreign_1d": -1786626662,
-      "net_foreign_1d_formatted": "-Rp 1.8 M",
-      "net_foreign_5d": -2459580340,
-      "net_foreign_5d_formatted": "-Rp 2.5 M",
-      "net_foreign_20d": -18590729082,
-      "net_foreign_20d_formatted": "-Rp 18.6 M",
-      "net_foreign_65d": -46531824963,
-      "net_foreign_65d_formatted": "-Rp 46.5 M",
+      "net_foreign_1d": -1035109098,
+      "net_foreign_1d_formatted": "-Rp 1.0 M",
+      "net_foreign_5d": -1708062776,
+      "net_foreign_5d_formatted": "-Rp 1.7 M",
+      "net_foreign_20d": -17839211518,
+      "net_foreign_20d_formatted": "-Rp 17.8 M",
+      "net_foreign_65d": -45780307399,
+      "net_foreign_65d_formatted": "-Rp 45.8 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -12789,7 +12789,7 @@
         -920247720,
         0,
         247294042,
-        -1786626662
+        -1035109098
       ],
       "daily_prices": [
         1495,
@@ -12856,21 +12856,21 @@
         1110,
         1110,
         1115,
-        1080
+        1095
       ],
       "last_date": "2026-12-29"
     },
     "MIKA": {
       "ticker": "MIKA",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": 277260936,
-      "net_foreign_1d_formatted": "+Rp 277 Jt",
-      "net_foreign_5d": 425866779,
-      "net_foreign_5d_formatted": "+Rp 426 Jt",
-      "net_foreign_20d": -331542743,
-      "net_foreign_20d_formatted": "-Rp 332 Jt",
-      "net_foreign_65d": -1663259777,
-      "net_foreign_65d_formatted": "-Rp 1.7 M",
+      "net_foreign_1d": 110829383,
+      "net_foreign_1d_formatted": "+Rp 111 Jt",
+      "net_foreign_5d": 259435226,
+      "net_foreign_5d_formatted": "+Rp 259 Jt",
+      "net_foreign_20d": -497974296,
+      "net_foreign_20d_formatted": "-Rp 498 Jt",
+      "net_foreign_65d": -1829691330,
+      "net_foreign_65d_formatted": "-Rp 1.8 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -13073,7 +13073,7 @@
         0,
         0,
         -19016970,
-        277260936
+        110829383
       ],
       "daily_prices": [
         1675,
@@ -13140,21 +13140,21 @@
         1375,
         1375,
         1370,
-        1415
+        1388
       ],
       "last_date": "2026-12-29"
     },
     "MPMX": {
       "ticker": "MPMX",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -41101314,
-      "net_foreign_1d_formatted": "-Rp 41 Jt",
-      "net_foreign_5d": -19433065,
-      "net_foreign_5d_formatted": "-Rp 19 Jt",
-      "net_foreign_20d": -119062740,
-      "net_foreign_20d_formatted": "-Rp 119 Jt",
-      "net_foreign_65d": -485172712,
-      "net_foreign_65d_formatted": "-Rp 485 Jt",
+      "net_foreign_1d": -13787013,
+      "net_foreign_1d_formatted": "-Rp 14 Jt",
+      "net_foreign_5d": 7881236,
+      "net_foreign_5d_formatted": "+Rp 8 Jt",
+      "net_foreign_20d": -91748439,
+      "net_foreign_20d_formatted": "-Rp 92 Jt",
+      "net_foreign_65d": -457858411,
+      "net_foreign_65d_formatted": "-Rp 458 Jt",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -13357,7 +13357,7 @@
         12884290,
         0,
         0,
-        -41101314
+        -13787013
       ],
       "daily_prices": [
         1015,
@@ -13424,21 +13424,21 @@
         1065,
         1065,
         1065,
-        1055
+        1062
       ],
       "last_date": "2026-12-29"
     },
     "MYOR": {
       "ticker": "MYOR",
       "foreign_participation_pct": 25.0,
-      "net_foreign_1d": 160126589,
-      "net_foreign_1d_formatted": "+Rp 160 Jt",
-      "net_foreign_5d": 33961613,
-      "net_foreign_5d_formatted": "+Rp 34 Jt",
-      "net_foreign_20d": -113657477,
-      "net_foreign_20d_formatted": "-Rp 114 Jt",
-      "net_foreign_65d": 358769239,
-      "net_foreign_65d_formatted": "+Rp 359 Jt",
+      "net_foreign_1d": 52782468,
+      "net_foreign_1d_formatted": "+Rp 53 Jt",
+      "net_foreign_5d": -73382508,
+      "net_foreign_5d_formatted": "-Rp 73 Jt",
+      "net_foreign_20d": -221001598,
+      "net_foreign_20d_formatted": "-Rp 221 Jt",
+      "net_foreign_65d": 251425118,
+      "net_foreign_65d_formatted": "+Rp 251 Jt",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -13641,7 +13641,7 @@
         177103557,
         0,
         -69412563,
-        160126589
+        52782468
       ],
       "daily_prices": [
         1405,
@@ -13708,21 +13708,21 @@
         1495,
         1495,
         1475,
-        1500
+        1483
       ],
       "last_date": "2026-12-29"
     },
     "NRCA": {
       "ticker": "NRCA",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -17869819,
-      "net_foreign_1d_formatted": "-Rp 18 Jt",
-      "net_foreign_5d": -67315143,
-      "net_foreign_5d_formatted": "-Rp 67 Jt",
-      "net_foreign_20d": -301392231,
-      "net_foreign_20d_formatted": "-Rp 301 Jt",
-      "net_foreign_65d": -306678344,
-      "net_foreign_65d_formatted": "-Rp 307 Jt",
+      "net_foreign_1d": -7090936,
+      "net_foreign_1d_formatted": "-Rp 7 Jt",
+      "net_foreign_5d": -56536260,
+      "net_foreign_5d_formatted": "-Rp 57 Jt",
+      "net_foreign_20d": -290613348,
+      "net_foreign_20d_formatted": "-Rp 291 Jt",
+      "net_foreign_65d": -295899461,
+      "net_foreign_65d_formatted": "-Rp 296 Jt",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -13925,7 +13925,7 @@
         -7231996,
         6495256,
         -48708584,
-        -17869819
+        -7090936
       ],
       "daily_prices": [
         530,
@@ -13992,21 +13992,21 @@
         378,
         380,
         372,
-        360
+        367
       ],
       "last_date": "2026-12-29"
     },
     "PGAS": {
       "ticker": "PGAS",
       "foreign_participation_pct": 28.0,
-      "net_foreign_1d": -346407360,
-      "net_foreign_1d_formatted": "-Rp 346 Jt",
-      "net_foreign_5d": 602823983,
-      "net_foreign_5d_formatted": "+Rp 603 Jt",
-      "net_foreign_20d": 6598942200,
+      "net_foreign_1d": -384485852,
+      "net_foreign_1d_formatted": "-Rp 384 Jt",
+      "net_foreign_5d": 564745491,
+      "net_foreign_5d_formatted": "+Rp 565 Jt",
+      "net_foreign_20d": 6560863708,
       "net_foreign_20d_formatted": "+Rp 6.6 M",
-      "net_foreign_65d": 25560549491,
-      "net_foreign_65d_formatted": "+Rp 25.6 M",
+      "net_foreign_65d": 25522470999,
+      "net_foreign_65d_formatted": "+Rp 25.5 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -14209,7 +14209,7 @@
         1310782240,
         -763821873,
         182102708,
-        -346407360
+        -384485852
       ],
       "daily_prices": [
         1440,
@@ -14276,21 +14276,21 @@
         1590,
         1565,
         1575,
-        1560
+        1558
       ],
       "last_date": "2026-12-29"
     },
     "PGEO": {
       "ticker": "PGEO",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": 0,
-      "net_foreign_1d_formatted": "Rp 0",
-      "net_foreign_5d": 496179574,
-      "net_foreign_5d_formatted": "+Rp 496 Jt",
-      "net_foreign_20d": -3699200113,
-      "net_foreign_20d_formatted": "-Rp 3.7 M",
-      "net_foreign_65d": -17973550154,
-      "net_foreign_65d_formatted": "-Rp 18.0 M",
+      "net_foreign_1d": -408640420,
+      "net_foreign_1d_formatted": "-Rp 409 Jt",
+      "net_foreign_5d": 87539154,
+      "net_foreign_5d_formatted": "+Rp 88 Jt",
+      "net_foreign_20d": -4107840533,
+      "net_foreign_20d_formatted": "-Rp 4.1 M",
+      "net_foreign_65d": -18382190574,
+      "net_foreign_65d_formatted": "-Rp 18.4 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -14493,7 +14493,7 @@
         60807836,
         416630181,
         -259084972,
-        0
+        -408640420
       ],
       "daily_prices": [
         1010,
@@ -14560,20 +14560,20 @@
         785,
         795,
         790,
-        790
+        780
       ],
       "last_date": "2026-12-29"
     },
     "POWR": {
       "ticker": "POWR",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": 25220157,
-      "net_foreign_1d_formatted": "+Rp 25 Jt",
-      "net_foreign_5d": 11634114,
-      "net_foreign_5d_formatted": "+Rp 12 Jt",
-      "net_foreign_20d": -648845918,
-      "net_foreign_20d_formatted": "-Rp 649 Jt",
-      "net_foreign_65d": -1712130018,
+      "net_foreign_1d": 0,
+      "net_foreign_1d_formatted": "Rp 0",
+      "net_foreign_5d": -13586043,
+      "net_foreign_5d_formatted": "-Rp 14 Jt",
+      "net_foreign_20d": -674066075,
+      "net_foreign_20d_formatted": "-Rp 674 Jt",
+      "net_foreign_65d": -1737350175,
       "net_foreign_65d_formatted": "-Rp 1.7 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -14777,7 +14777,7 @@
         39243444,
         -35458772,
         0,
-        25220157
+        0
       ],
       "daily_prices": [
         935,
@@ -14844,21 +14844,21 @@
         850,
         840,
         840,
-        845
+        840
       ],
       "last_date": "2026-12-29"
     },
     "PTBA": {
       "ticker": "PTBA",
       "foreign_participation_pct": 25.0,
-      "net_foreign_1d": -7353537598,
-      "net_foreign_1d_formatted": "-Rp 7.4 M",
-      "net_foreign_5d": -8537350449,
-      "net_foreign_5d_formatted": "-Rp 8.5 M",
-      "net_foreign_20d": -3380223571,
-      "net_foreign_20d_formatted": "-Rp 3.4 M",
-      "net_foreign_65d": 1005692103,
-      "net_foreign_65d_formatted": "+Rp 1.0 M",
+      "net_foreign_1d": -5901799577,
+      "net_foreign_1d_formatted": "-Rp 5.9 M",
+      "net_foreign_5d": -7085612428,
+      "net_foreign_5d_formatted": "-Rp 7.1 M",
+      "net_foreign_20d": -1928485550,
+      "net_foreign_20d_formatted": "-Rp 1.9 M",
+      "net_foreign_65d": 2457430124,
+      "net_foreign_65d_formatted": "+Rp 2.5 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -15061,7 +15061,7 @@
         -1305632188,
         305968680,
         -184149343,
-        -7353537598
+        -5901799577
       ],
       "daily_prices": [
         3180,
@@ -15128,21 +15128,21 @@
         2870,
         2890,
         2880,
-        2750
+        2777
       ],
       "last_date": "2026-12-29"
     },
     "PWON": {
       "ticker": "PWON",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -51480241,
-      "net_foreign_1d_formatted": "-Rp 51 Jt",
-      "net_foreign_5d": -43081358,
-      "net_foreign_5d_formatted": "-Rp 43 Jt",
-      "net_foreign_20d": 5337117733,
-      "net_foreign_20d_formatted": "+Rp 5.3 M",
-      "net_foreign_65d": 11737067914,
-      "net_foreign_65d_formatted": "+Rp 11.7 M",
+      "net_foreign_1d": -17305813,
+      "net_foreign_1d_formatted": "-Rp 17 Jt",
+      "net_foreign_5d": -8906930,
+      "net_foreign_5d_formatted": "-Rp 9 Jt",
+      "net_foreign_20d": 5371292161,
+      "net_foreign_20d_formatted": "+Rp 5.4 M",
+      "net_foreign_65d": 11771242342,
+      "net_foreign_65d_formatted": "+Rp 11.8 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -15345,7 +15345,7 @@
         81599754,
         -163520482,
         398364348,
-        -51480241
+        -17305813
       ],
       "daily_prices": [
         258,
@@ -15412,20 +15412,20 @@
         314,
         312,
         318,
-        314
+        317
       ],
       "last_date": "2026-12-29"
     },
     "SIDO": {
       "ticker": "SIDO",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -33160677,
-      "net_foreign_1d_formatted": "-Rp 33 Jt",
-      "net_foreign_5d": 314456706,
-      "net_foreign_5d_formatted": "+Rp 314 Jt",
-      "net_foreign_20d": 75323145,
-      "net_foreign_20d_formatted": "+Rp 75 Jt",
-      "net_foreign_65d": -10849016779,
+      "net_foreign_1d": -11096906,
+      "net_foreign_1d_formatted": "-Rp 11 Jt",
+      "net_foreign_5d": 336520477,
+      "net_foreign_5d_formatted": "+Rp 337 Jt",
+      "net_foreign_20d": 97386916,
+      "net_foreign_20d_formatted": "+Rp 97 Jt",
+      "net_foreign_65d": -10826953008,
       "net_foreign_65d_formatted": "-Rp 10.8 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -15629,7 +15629,7 @@
         0,
         288232337,
         36307062,
-        -33160677
+        -11096906
       ],
       "daily_prices": [
         348,
@@ -15696,21 +15696,21 @@
         332,
         340,
         342,
-        340
+        341
       ],
       "last_date": "2026-12-29"
     },
     "SILO": {
       "ticker": "SILO",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": 4097507,
-      "net_foreign_1d_formatted": "+Rp 4 Jt",
-      "net_foreign_5d": -56973662,
-      "net_foreign_5d_formatted": "-Rp 57 Jt",
-      "net_foreign_20d": -439363871,
-      "net_foreign_20d_formatted": "-Rp 439 Jt",
-      "net_foreign_65d": -980739339,
-      "net_foreign_65d_formatted": "-Rp 981 Jt",
+      "net_foreign_1d": 2728431,
+      "net_foreign_1d_formatted": "+Rp 3 Jt",
+      "net_foreign_5d": -58342738,
+      "net_foreign_5d_formatted": "-Rp 58 Jt",
+      "net_foreign_20d": -440732947,
+      "net_foreign_20d_formatted": "-Rp 441 Jt",
+      "net_foreign_65d": -982108415,
+      "net_foreign_65d_formatted": "-Rp 982 Jt",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -15913,7 +15913,7 @@
         -50799818,
         -1757505,
         5226271,
-        4097507
+        2728431
       ],
       "daily_prices": [
         1975,
@@ -15980,20 +15980,20 @@
         1390,
         1385,
         1400,
-        1405
+        1403
       ],
       "last_date": "2026-12-29"
     },
     "SMDR": {
       "ticker": "SMDR",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -28795580,
-      "net_foreign_1d_formatted": "-Rp 29 Jt",
-      "net_foreign_5d": -91413840,
-      "net_foreign_5d_formatted": "-Rp 91 Jt",
-      "net_foreign_20d": -291558933,
-      "net_foreign_20d_formatted": "-Rp 292 Jt",
-      "net_foreign_65d": -4628746224,
+      "net_foreign_1d": 0,
+      "net_foreign_1d_formatted": "Rp 0",
+      "net_foreign_5d": -62618260,
+      "net_foreign_5d_formatted": "-Rp 63 Jt",
+      "net_foreign_20d": -262763353,
+      "net_foreign_20d_formatted": "-Rp 263 Jt",
+      "net_foreign_65d": -4599950644,
       "net_foreign_65d_formatted": "-Rp 4.6 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -16197,7 +16197,7 @@
         -53116412,
         -18317792,
         -28944517,
-        -28795580
+        0
       ],
       "daily_prices": [
         386,
@@ -16264,21 +16264,21 @@
         300,
         298,
         294,
-        292
+        294
       ],
       "last_date": "2026-12-29"
     },
     "SMGR": {
       "ticker": "SMGR",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -70702380,
-      "net_foreign_1d_formatted": "-Rp 71 Jt",
-      "net_foreign_5d": -681379563,
-      "net_foreign_5d_formatted": "-Rp 681 Jt",
-      "net_foreign_20d": -3923819340,
+      "net_foreign_1d": -11855934,
+      "net_foreign_1d_formatted": "-Rp 12 Jt",
+      "net_foreign_5d": -622533117,
+      "net_foreign_5d_formatted": "-Rp 623 Jt",
+      "net_foreign_20d": -3864972894,
       "net_foreign_20d_formatted": "-Rp 3.9 M",
-      "net_foreign_65d": 376171862,
-      "net_foreign_65d_formatted": "+Rp 376 Jt",
+      "net_foreign_65d": 435018308,
+      "net_foreign_65d_formatted": "+Rp 435 Jt",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -16481,7 +16481,7 @@
         -96422016,
         40124967,
         -206847903,
-        -70702380
+        -11855934
       ],
       "daily_prices": [
         1515,
@@ -16548,7 +16548,7 @@
         1390,
         1395,
         1370,
-        1360
+        1368
       ],
       "last_date": "2026-12-29"
     },
@@ -16839,13 +16839,13 @@
     "SMSM": {
       "ticker": "SMSM",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": 60489348,
-      "net_foreign_1d_formatted": "+Rp 60 Jt",
-      "net_foreign_5d": 133775501,
-      "net_foreign_5d_formatted": "+Rp 134 Jt",
-      "net_foreign_20d": 219872997,
-      "net_foreign_20d_formatted": "+Rp 220 Jt",
-      "net_foreign_65d": -5869469607,
+      "net_foreign_1d": 13350901,
+      "net_foreign_1d_formatted": "+Rp 13 Jt",
+      "net_foreign_5d": 86637054,
+      "net_foreign_5d_formatted": "+Rp 87 Jt",
+      "net_foreign_20d": 172734550,
+      "net_foreign_20d_formatted": "+Rp 173 Jt",
+      "net_foreign_65d": -5916608054,
       "net_foreign_65d_formatted": "-Rp 5.9 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -17049,7 +17049,7 @@
         11370180,
         53947310,
         21875301,
-        60489348
+        13350901
       ],
       "daily_prices": [
         1670,
@@ -17116,20 +17116,20 @@
         1680,
         1695,
         1705,
-        1720
+        1708
       ],
       "last_date": "2026-12-29"
     },
     "TBIG": {
       "ticker": "TBIG",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -12468725,
-      "net_foreign_1d_formatted": "-Rp 12 Jt",
-      "net_foreign_5d": 35086249,
-      "net_foreign_5d_formatted": "+Rp 35 Jt",
-      "net_foreign_20d": -1407437616,
+      "net_foreign_1d": -45263746,
+      "net_foreign_1d_formatted": "-Rp 45 Jt",
+      "net_foreign_5d": 2291228,
+      "net_foreign_5d_formatted": "+Rp 2 Jt",
+      "net_foreign_20d": -1440232637,
       "net_foreign_20d_formatted": "-Rp 1.4 M",
-      "net_foreign_65d": -1965700212,
+      "net_foreign_65d": -1998495233,
       "net_foreign_65d_formatted": "-Rp 2.0 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
@@ -17333,7 +17333,7 @@
         38788891,
         3289173,
         5476910,
-        -12468725
+        -45263746
       ],
       "daily_prices": [
         1445,
@@ -17400,21 +17400,21 @@
         1335,
         1340,
         1345,
-        1340
+        1327
       ],
       "last_date": "2026-12-29"
     },
     "TLKM": {
       "ticker": "TLKM",
       "foreign_participation_pct": 42.0,
-      "net_foreign_1d": 9602235202,
-      "net_foreign_1d_formatted": "+Rp 9.6 M",
-      "net_foreign_5d": -5563987699,
-      "net_foreign_5d_formatted": "-Rp 5.6 M",
-      "net_foreign_20d": 105302758249,
-      "net_foreign_20d_formatted": "+Rp 105.3 M",
-      "net_foreign_65d": -734069355954,
-      "net_foreign_65d_formatted": "-Rp 734.1 M",
+      "net_foreign_1d": 7168641189,
+      "net_foreign_1d_formatted": "+Rp 7.2 M",
+      "net_foreign_5d": -7997581712,
+      "net_foreign_5d_formatted": "-Rp 8.0 M",
+      "net_foreign_20d": 102869164236,
+      "net_foreign_20d_formatted": "+Rp 102.9 M",
+      "net_foreign_65d": -736502949967,
+      "net_foreign_65d_formatted": "-Rp 736.5 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -17617,7 +17617,7 @@
         -1774618026,
         2131872867,
         -7052867108,
-        9602235202
+        7168641189
       ],
       "daily_prices": [
         2370,
@@ -17684,21 +17684,21 @@
         2160,
         2180,
         2140,
-        2180
+        2170
       ],
       "last_date": "2026-12-29"
     },
     "TOWR": {
       "ticker": "TOWR",
       "foreign_participation_pct": 25.0,
-      "net_foreign_1d": -367742177,
-      "net_foreign_1d_formatted": "-Rp 368 Jt",
-      "net_foreign_5d": 1187447728,
-      "net_foreign_5d_formatted": "+Rp 1.2 M",
-      "net_foreign_20d": 1293098331,
-      "net_foreign_20d_formatted": "+Rp 1.3 M",
-      "net_foreign_65d": -7450909102,
-      "net_foreign_65d_formatted": "-Rp 7.5 M",
+      "net_foreign_1d": -62992873,
+      "net_foreign_1d_formatted": "-Rp 63 Jt",
+      "net_foreign_5d": 1492197032,
+      "net_foreign_5d_formatted": "+Rp 1.5 M",
+      "net_foreign_20d": 1597847635,
+      "net_foreign_20d_formatted": "+Rp 1.6 M",
+      "net_foreign_65d": -7146159798,
+      "net_foreign_65d_formatted": "-Rp 7.1 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -17901,7 +17901,7 @@
         181926195,
         282383510,
         797624006,
-        -367742177
+        -62992873
       ],
       "daily_prices": [
         382,
@@ -17968,21 +17968,21 @@
         358,
         362,
         372,
-        360
+        370
       ],
       "last_date": "2026-12-29"
     },
     "TPIA": {
       "ticker": "TPIA",
       "foreign_participation_pct": 22.0,
-      "net_foreign_1d": -6255321187,
-      "net_foreign_1d_formatted": "-Rp 6.3 M",
-      "net_foreign_5d": -2007353928,
-      "net_foreign_5d_formatted": "-Rp 2.0 M",
-      "net_foreign_20d": 15508060857,
-      "net_foreign_20d_formatted": "+Rp 15.5 M",
-      "net_foreign_65d": 60868457017,
-      "net_foreign_65d_formatted": "+Rp 60.9 M",
+      "net_foreign_1d": -1600393560,
+      "net_foreign_1d_formatted": "-Rp 1.6 M",
+      "net_foreign_5d": 2647573699,
+      "net_foreign_5d_formatted": "+Rp 2.6 M",
+      "net_foreign_20d": 20162988484,
+      "net_foreign_20d_formatted": "+Rp 20.2 M",
+      "net_foreign_65d": 65523384644,
+      "net_foreign_65d_formatted": "+Rp 65.5 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -18185,7 +18185,7 @@
         4367558548,
         604127241,
         -1151990045,
-        -6255321187
+        -1600393560
       ],
       "daily_prices": [
         1725,
@@ -18252,21 +18252,21 @@
         1295,
         1300,
         1290,
-        1215
+        1272
       ],
       "last_date": "2026-12-29"
     },
     "UNTR": {
       "ticker": "UNTR",
       "foreign_participation_pct": 38.0,
-      "net_foreign_1d": -3176158798,
-      "net_foreign_1d_formatted": "-Rp 3.2 M",
-      "net_foreign_5d": 3278363118,
-      "net_foreign_5d_formatted": "+Rp 3.3 M",
-      "net_foreign_20d": 1054508251,
-      "net_foreign_20d_formatted": "+Rp 1.1 M",
-      "net_foreign_65d": 17371518165,
-      "net_foreign_65d_formatted": "+Rp 17.4 M",
+      "net_foreign_1d": -2085772793,
+      "net_foreign_1d_formatted": "-Rp 2.1 M",
+      "net_foreign_5d": 4368749123,
+      "net_foreign_5d_formatted": "+Rp 4.4 M",
+      "net_foreign_20d": 2144894256,
+      "net_foreign_20d_formatted": "+Rp 2.1 M",
+      "net_foreign_65d": 18461904170,
+      "net_foreign_65d_formatted": "+Rp 18.5 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -18469,7 +18469,7 @@
         -2253507249,
         -160034860,
         -2936582629,
-        -3176158798
+        -2085772793
       ],
       "daily_prices": [
         24375,
@@ -18536,21 +18536,21 @@
         25025,
         24975,
         24650,
-        24100
+        24292
       ],
       "last_date": "2026-12-29"
     },
     "UNVR": {
       "ticker": "UNVR",
       "foreign_participation_pct": 38.0,
-      "net_foreign_1d": 1215067354,
-      "net_foreign_1d_formatted": "+Rp 1.2 M",
-      "net_foreign_5d": 210111889,
-      "net_foreign_5d_formatted": "+Rp 210 Jt",
-      "net_foreign_20d": -10000545870,
-      "net_foreign_20d_formatted": "-Rp 10.0 M",
-      "net_foreign_65d": 3782724976,
-      "net_foreign_65d_formatted": "+Rp 3.8 M",
+      "net_foreign_1d": 649693909,
+      "net_foreign_1d_formatted": "+Rp 650 Jt",
+      "net_foreign_5d": -355261556,
+      "net_foreign_5d_formatted": "-Rp 355 Jt",
+      "net_foreign_20d": -10565919315,
+      "net_foreign_20d_formatted": "-Rp 10.6 M",
+      "net_foreign_65d": 3217351531,
+      "net_foreign_65d_formatted": "+Rp 3.2 M",
       "status": "Neutral",
       "status_id": "Netral / Rotasi Normal",
       "badge_color": "slate",
@@ -18753,7 +18753,7 @@
         -154251702,
         -928581300,
         147494145,
-        1215067354
+        649693909
       ],
       "daily_prices": [
         1635,
@@ -18820,7 +18820,7 @@
         1400,
         1380,
         1385,
-        1425
+        1407
       ],
       "last_date": "2026-12-29"
     }
